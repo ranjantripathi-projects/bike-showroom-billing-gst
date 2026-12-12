@@ -1,0 +1,10 @@
+# Never commit real business data: backups, exports and GST files stay on your laptop.
+*.json
+showroom-desk-backup-*
+showroom-desk-unreadable-*
+GSTR1_*.xlsx
+Registers_*.xlsx
+Stock_register_*.xlsx
+Template_*.xlsx
+.DS_Store
+Thumbs.db
